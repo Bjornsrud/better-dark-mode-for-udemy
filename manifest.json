@@ -1,0 +1,13 @@
+{
+    "manifest_version": 3,
+    "name": "Better Dark Mode for Udemy",
+    "version": "0.1.0",
+    "description": "An unofficial dark mode extension for Udemy.",
+    "content_scripts": [
+        {
+            "matches": ["https://*.udemy.com/*"],
+            "css": ["dark.css"],
+            "run_at": "document_start"
+        }
+    ]
+}
