@@ -3,10 +3,18 @@
     "name": "Better Dark Mode for Udemy",
     "version": "0.1.0",
     "description": "An unofficial dark mode extension for Udemy.",
+    "permissions": ["storage"],
+    "action": {
+        "default_title": "Toggle Udemy Dark Mode"
+    },
+    "background": {
+        "service_worker": "background.js"
+    },
     "content_scripts": [
         {
             "matches": ["https://*.udemy.com/*"],
             "css": ["dark_mode.css"],
+            "js": ["content.js"],
             "run_at": "document_start"
         }
     ]

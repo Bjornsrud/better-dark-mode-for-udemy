@@ -1,8 +1,17 @@
-:root {
+:root.udemy-dark-mode {
     color-scheme: dark;
+
+    --applied-background-default: var(--color-gray-650) !important;
+    --applied-background-pale: var(--color-gray-600) !important;
+    --applied-background-midtone: var(--color-gray-550) !important;
+
+    --applied-text-default: var(--color-gray-100) !important;
+    --applied-text-subdued: var(--color-gray-300) !important;
+    --applied-text-link: var(--color-purple-200) !important;
+
+    --applied-border-default: var(--color-gray-450) !important;
 }
 
-body {
-    background-color: #121212 !important;
-    color: #e0e0e0 !important;
+:root.udemy-dark-mode body {
+    color: var(--applied-text-default) !important;
 }
