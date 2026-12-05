@@ -6,7 +6,7 @@
     "content_scripts": [
         {
             "matches": ["https://*.udemy.com/*"],
-            "css": ["dark.css"],
+            "css": ["dark_mode.css"],
             "run_at": "document_start"
         }
     ]
