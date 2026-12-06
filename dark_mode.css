@@ -1223,3 +1223,8 @@ a.ud-btn-ghost[class*="link-bar_nav-button__"]:is(:hover, :focus-visible, [aria-
 [class*="_search-icon-container_"] > svg.ud-icon-color-neutral {
     --applied-icon-neutral: var(--applied-text-subdued);
 }
+
+:root.udemy-dark-mode [class*="course-objectives-quick-view-box_popover-wrapper__"]
+svg.ud-block-list-item-icon.ud-icon-color-neutral:has(> use:is([href="#icon-tick"], [xlink\:href="#icon-tick"])) {
+    --applied-icon-neutral: var(--applied-text-subdued);
+}
