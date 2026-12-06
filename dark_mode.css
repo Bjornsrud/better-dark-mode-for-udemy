@@ -1196,3 +1196,19 @@ a.ud-btn-ghost[class*="link-bar_nav-button__"]:is(:hover, :focus-visible, [aria-
     background-color: var(--applied-background-midtone);
     color: var(--applied-text-default);
 }
+
+:root.udemy-dark-mode header.ud-header
+[class*="panel-menu_panel__"]:has(> a[data-testid="header-shopping-cta"][href="/"])
+> [class*="panel-menu_no-items__"] {
+    color: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode header.ud-header
+[class*="panel-menu_panel__"] > a[data-testid="header-shopping-cta"][href="/"] {
+    color: var(--applied-text-link);
+}
+
+:root.udemy-dark-mode header.ud-header
+[class*="panel-menu_panel__"] > a[data-testid="header-shopping-cta"][href="/"]:is(:hover, :focus-visible) {
+    color: color-mix(in oklch, var(--applied-text-link) 75%, var(--applied-text-default));
+}
