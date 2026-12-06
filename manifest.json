@@ -2,7 +2,7 @@
     "manifest_version": 3,
     "name": "Dark Mode for Udemy",
     "version": "1.0.1",
-    "description": "Unofficial dark mode for Udemy that works with videos, quizzes, coding exercises, course lists, and checkout. Click the pink D to toggle.",
+    "description": "Unofficial dark mode for Udemy that works correctly with videos, quizzes, coding exercises, course lists, and checkout. Click the pink D to toggle.",
     "permissions": [
         "storage"
     ],
