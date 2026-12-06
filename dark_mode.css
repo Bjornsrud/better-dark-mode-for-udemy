@@ -1212,3 +1212,14 @@ a.ud-btn-ghost[class*="link-bar_nav-button__"]:is(:hover, :focus-visible, [aria-
 [class*="panel-menu_panel__"] > a[data-testid="header-shopping-cta"][href="/"]:is(:hover, :focus-visible) {
     color: color-mix(in oklch, var(--applied-text-link) 75%, var(--applied-text-default));
 }
+
+:root.udemy-dark-mode header input[data-testid="typeahead-input"].ud-text-input {
+    background-color: var(--applied-background-pale);
+    color: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode header
+[class*="_input-container_"]:has(> input[data-testid="typeahead-input"])
+[class*="_search-icon-container_"] > svg.ud-icon-color-neutral {
+    --applied-icon-neutral: var(--applied-text-subdued);
+}
