@@ -1229,12 +1229,16 @@ svg.ud-block-list-item-icon.ud-icon-color-neutral:has(> use:is([href="#icon-tick
     --applied-icon-neutral: var(--applied-text-subdued);
 }
 
+:root.udemy-dark-mode:has(main [class*="cart_empty-cart-message__"])
+[class*="course-details-quick-view-box_popover-wrapper__"] a[data-testid="quick-view-box-title"],
 :root.udemy-dark-mode main:has([class*="cart_empty-cart-message__"])
-:is(a[class*="course-details-quick-view-box_title__"], a[class*="popular-topics-unit_topic-tag__"]) {
+a[class*="popular-topics-unit_topic-tag__"] {
     color: var(--applied-text-default);
 }
 
+:root.udemy-dark-mode:has(main [class*="cart_empty-cart-message__"])
+[class*="course-details-quick-view-box_popover-wrapper__"] a[data-testid="quick-view-box-title"]:is(:hover, :focus-visible),
 :root.udemy-dark-mode main:has([class*="cart_empty-cart-message__"])
-:is(a[class*="course-details-quick-view-box_title__"], a[class*="popular-topics-unit_topic-tag__"]):is(:hover, :focus-visible) {
+a[class*="popular-topics-unit_topic-tag__"]:is(:hover, :focus-visible) {
     color: var(--applied-text-link);
 }
