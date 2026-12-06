@@ -1190,3 +1190,9 @@ a.ud-btn-ghost[class*="link-bar_nav-button__"]:is(:hover, :focus-visible, [aria-
 > :is([class*="subcategory-link-bar_category__"], [class*="subcategory-link-bar_subcategory__"]) {
     color: var(--applied-text-link) !important;
 }
+
+:root.udemy-dark-mode [data-purpose="playback-rate-button"]:is(:hover, :focus-visible, [aria-expanded="true"])
+> [class*="playback-rate-module--trigger-text--"] {
+    background-color: var(--applied-background-midtone);
+    color: var(--applied-text-default);
+}
