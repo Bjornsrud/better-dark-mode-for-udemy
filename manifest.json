@@ -2,7 +2,7 @@
     "manifest_version": 3,
     "name": "Dark Mode for Udemy",
     "version": "1.0.1",
-    "description": "An unofficial dark mode extension for Udemy, that correctly handles video player, quizzes, coding exercises, lists, and purchases.",
+    "description": "An unofficial dark mode extension for Udemy, that correctly handles video player, quizzes, coding exercises, lists, and purchases. \nTo use, pin the plugin, and click the pink D-icon to run on or off. The colored dot shows green when activated, and red when deactivated.",
     "permissions": [
         "storage"
     ],
