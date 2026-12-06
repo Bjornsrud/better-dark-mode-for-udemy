@@ -11,4 +11,4 @@ In version 1.0, I tested quizzes, coding exercises, purchases and checkout, and 
 3. Click **Load unpacked** and select the extracted folder containing `manifest.json`.
 4. Pin the extension from Chrome's Extensions menu if you want it on the toolbar. Click the pink **D** to toggle dark mode. The small dot is green when dark mode is on and gray when it's off.
 
-I don't plan to publish this extension on the Chrome Web Store for now.
+I don't plan to publish this extension on the Chrome Marketplace for now.
