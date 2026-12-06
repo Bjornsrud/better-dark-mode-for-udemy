@@ -15,3 +15,1178 @@
 :root.udemy-dark-mode body {
     color: var(--applied-text-default) !important;
 }
+
+:root.udemy-dark-mode header.ud-header {
+    background-color: var(--applied-background-default) !important;
+}
+
+:root.udemy-dark-mode header.ud-header .ud-search-form-autocomplete {
+    background-color: var(--applied-background-pale) !important;
+    border-color: var(--color-gray-300) !important;
+}
+
+:root.udemy-dark-mode header.ud-header .ud-search-form-autocomplete-input {
+    color: var(--applied-text-default) !important;
+}
+
+:root.udemy-dark-mode header.ud-header .js-header-button > svg.ud-icon-color-neutral {
+    --applied-icon-neutral: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode header.ud-header .ud-search-form-autocomplete button > svg.ud-icon-color-neutral {
+    --applied-icon-neutral: var(--applied-text-subdued);
+}
+
+:root.udemy-dark-mode header a[href="/"] img[alt="Udemy"][src$="/logo-udemy.svg"] {
+    content: url("https://www.udemy.com/staticx/udemy/images/v7/logo-udemy-inverted.svg");
+}
+
+:root.udemy-dark-mode header.ud-header .ud-search-form-autocomplete-input:is(:hover, :focus) {
+    background-color: transparent !important;
+}
+
+:root.udemy-dark-mode header.ud-header .ud-search-form-autocomplete .js-suggestions {
+    background-color: var(--applied-background-default) !important;
+}
+
+:root.udemy-dark-mode header.ud-header .js-suggestions
+.ud-search-form-autocomplete-suggestion-block-list-item:is(
+    :hover,
+    :has(.ud-search-form-autocomplete-suggestion[aria-selected="true"])
+),
+:root.udemy-dark-mode header.ud-header .js-suggestions
+.ud-search-form-autocomplete-suggestion:is(:hover, [aria-selected="true"]) {
+    background-color: var(--applied-background-midtone) !important;
+}
+
+:root.udemy-dark-mode header.ud-header .js-suggestions
+.ud-search-form-autocomplete-group-icon > svg.ud-icon-color-neutral {
+    --applied-icon-neutral: var(--applied-text-subdued);
+}
+
+:root.udemy-dark-mode header.ud-header
+:is(.js-browse-nav-level-one, .js-browse-nav-level-two)
+.ud-block-list-item:is(:hover, :focus-visible) {
+    background-color: var(--applied-background-midtone) !important;
+}
+
+:root.udemy-dark-mode header.ud-header
+.js-browse-nav-level-three .ud-block-list-item-content-loading {
+    background-color: var(--applied-background-midtone);
+}
+
+:root.udemy-dark-mode main button.ud-carousel-pager-button.ud-btn-white-solid {
+    background-color: var(--applied-background-pale);
+}
+
+:root.udemy-dark-mode main button.ud-carousel-pager-button.ud-btn-white-solid:hover {
+    background-color: var(--applied-background-midtone);
+}
+
+:root.udemy-dark-mode nav[class*="link-bar_link-bar__"] {
+    background-color: var(--applied-background-default);
+}
+
+:root.udemy-dark-mode nav[class*="link-bar_link-bar__"] a[class*="link-bar_nav-button__"] {
+    color: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode nav[class*="link-bar_link-bar__"] a[class*="link-bar_nav-button__"]:is(:hover, :focus-visible) {
+    color: var(--applied-text-link);
+}
+
+:root.udemy-dark-mode nav[class*="link-bar_link-bar__"] a[class*="link-bar_nav-button__"]::after {
+    border-bottom-color: var(--applied-text-link) !important;
+}
+
+:root.udemy-dark-mode main a[data-purpose="discovery-unit-url"] {
+    color: var(--applied-text-link);
+}
+
+:root.udemy-dark-mode main a[data-purpose="discovery-unit-url"]:hover {
+    color: color-mix(in oklch, var(--applied-text-link) 75%, var(--applied-text-default));
+}
+
+:root.udemy-dark-mode main a.ud-btn.ud-btn-ghost.ud-link-underline,
+:root.udemy-dark-mode main a.ud-btn.ud-btn-link-underline {
+    --ud-btn-color: var(--applied-text-link);
+    --ud-btn-focus-color: color-mix(in oklch, var(--applied-text-link) 75%, var(--applied-text-default));
+}
+
+:root.udemy-dark-mode main [data-purpose="messaging-banner"] a.ud-btn-white-solid {
+    --ud-btn-color: var(--color-gray-650);
+    --ud-btn-focus-color: var(--color-gray-650);
+}
+
+:root.udemy-dark-mode main [data-purpose="add-to-cart"] button.ud-btn-secondary.add-to-cart {
+    --ud-btn-color: var(--applied-text-link);
+    --ud-btn-focus-color: var(--applied-text-link);
+    --ud-btn-border: 1px solid var(--applied-text-link);
+}
+
+:root.udemy-dark-mode [class*="course-landing-page-module-scss-module__"][class*="__sidebar-container"] {
+    background-color: var(--applied-background-default);
+    color: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode [class*="__what-you-will-learn"],
+:root.udemy-dark-mode [class*="__course-includes-body"] {
+    background-color: var(--applied-background-default);
+    color: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode [class*="__what-you-will-learn"] li svg.ud-icon-color-neutral,
+:root.udemy-dark-mode [class*="__course-includes-body"] li svg.ud-icon-color-neutral {
+    --applied-icon-neutral: var(--applied-text-subdued);
+}
+
+:root.udemy-dark-mode [class*="use-subs-diff-module-scss-module__"][class*="__subs-diff-container"] {
+    color: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode
+[class*="use-subs-diff-module-scss-module__"][class*="__subs-diff-container"]
+[class*="_badge_"] {
+    background-color: var(--color-purple-400);
+}
+
+:root.udemy-dark-mode
+[class*="course-landing-page-module-scss-module__"][class*="__sidebar-container"]
+svg.ud-icon-color-neutral {
+    --applied-icon-neutral: var(--applied-text-subdued);
+}
+
+:root.udemy-dark-mode [data-purpose="course-curriculum"] {
+    background-color: var(--applied-background-default);
+    color: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode [data-purpose="course-curriculum"] svg.ud-icon-color-neutral {
+    --applied-icon-neutral: var(--applied-text-subdued);
+}
+
+:root.udemy-dark-mode [data-purpose="course-curriculum"] [class*="__course-lecture-title"] {
+    color: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode [data-purpose="course-curriculum"] [class*="__item-content-summary"] {
+    color: var(--color-gray-200);
+}
+
+:root.udemy-dark-mode .root-container.ud-color-scheme-light:has(
+    .ud-full-viewport-container[class*="course-landing-page-module-scss-module__"][class*="__layout-container"]
+) {
+    background-color: var(--applied-background-default);
+    color: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode
+[class*="review-feedback-module-scss-module__"][class*="__feedback-actions"]
+svg.ud-icon-color-neutral {
+    --applied-icon-neutral: var(--applied-text-subdued);
+}
+
+:root.udemy-dark-mode main [data-purpose="add-to-cart"] button.ud-btn-secondary.add-to-cart,
+:root.udemy-dark-mode button.ud-btn-secondary[data-purpose="add-to-cart-button"],
+:root.udemy-dark-mode button.ud-btn-secondary[data-purpose="show-reviews-modal-trigger-button"],
+:root.udemy-dark-mode [class*="students-also-bought-module-scss-module__"] button.ud-btn-secondary[class*="_focusable-label_"],
+:root.udemy-dark-mode [data-purpose="course-curriculum"] button.ud-btn-secondary[data-purpose="show-more"],
+:root.udemy-dark-mode header [class*="_my-learning-dropdown_"] a.ud-btn-secondary[href="/"],
+:root.udemy-dark-mode header a.ud-btn-secondary[href="/user/view-notifications/"],
+:root.udemy-dark-mode header [class*="_likes_"] [class*="_button-container_"] > button.ud-btn-secondary,
+:root.udemy-dark-mode header [class*="_profile-dropdown-item_"] > button.ud-btn-secondary,
+:root.udemy-dark-mode header.ud-header [data-purpose="add-to-cart"] > button.ud-btn-secondary.add-to-cart,
+:root.udemy-dark-mode a.ud-btn-secondary[data-purpose="report-abuse-link"] {
+    --ud-btn-color: var(--applied-text-link);
+    --ud-btn-focus-color: var(--applied-text-link);
+    --ud-btn-border: 1px solid var(--applied-text-link);
+}
+
+:root.udemy-dark-mode button.ud-btn-secondary[data-purpose="show-reviews-modal-trigger-button"]:hover,
+:root.udemy-dark-mode [class*="students-also-bought-module-scss-module__"] button.ud-btn-secondary[class*="_focusable-label_"]:hover,
+:root.udemy-dark-mode [data-purpose="course-curriculum"] button.ud-btn-secondary[data-purpose="show-more"]:hover,
+:root.udemy-dark-mode header [class*="_my-learning-dropdown_"] a.ud-btn-secondary[href="/"]:hover,
+:root.udemy-dark-mode header a.ud-btn-secondary[href="/user/view-notifications/"]:hover,
+:root.udemy-dark-mode header [class*="_likes_"] [class*="_button-container_"] > button.ud-btn-secondary:hover,
+:root.udemy-dark-mode header [class*="_profile-dropdown-item_"] > button.ud-btn-secondary:hover,
+:root.udemy-dark-mode header.ud-header [data-purpose="add-to-cart"] > button.ud-btn-secondary.add-to-cart:hover,
+:root.udemy-dark-mode a.ud-btn-secondary[data-purpose="report-abuse-link"]:hover {
+    background-color: var(--applied-background-midtone);
+}
+
+:root.udemy-dark-mode .my-courses__app .ud-tab-content[data-purpose="tab-container"] {
+    background-color: var(--applied-background-default);
+    color: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode [data-purpose="learning-reminder-banner"] [class*="alert-banner-module--alert-banner-information--"] {
+    background-color: var(--applied-background-pale);
+}
+
+:root.udemy-dark-mode .my-courses__app button[data-purpose="review-button"] [data-purpose="helper-text"] {
+    color: var(--applied-text-subdued);
+}
+
+:root.udemy-dark-mode [data-purpose="learning-reminder-banner"] svg.ud-icon-color-neutral {
+    --applied-icon-neutral: var(--applied-text-subdued);
+}
+
+:root.udemy-dark-mode [data-purpose="learning-reminder-banner"] button:is([data-purpose="action"], [data-purpose="dismiss"]) {
+    --ud-btn-color: var(--applied-text-link);
+    --ud-btn-focus-color: var(--applied-text-link);
+    --ud-btn-focus-background-color: var(--applied-background-midtone);
+}
+
+:root.udemy-dark-mode [data-purpose="learning-reminder-banner"] button.ud-btn-secondary[data-purpose="action"] {
+    --ud-btn-border: 1px solid var(--applied-text-link);
+}
+
+:root.udemy-dark-mode .my-courses__app [class*="search-my-courses--autosuggest--"] input.ud-text-input {
+    background-color: var(--applied-background-pale);
+    color: var(--applied-text-default);
+    border-color: var(--color-gray-300);
+    --applied-border-input-focus: var(--applied-text-link);
+}
+
+:root.udemy-dark-mode .my-courses__app [class*="search-my-courses--autosuggest--"] input.ud-text-input:focus {
+    border-color: var(--applied-text-link);
+}
+
+:root.udemy-dark-mode .my-courses__app [class*="filter-row-search-module--form--"] button[class*="filter-row-search-module--button--"] {
+    --ud-btn-background-color: var(--color-purple-350);
+    --ud-btn-focus-background-color: var(--color-purple-300);
+}
+
+:root.udemy-dark-mode .my-courses__app [class*="search-my-courses--autosuggest--"] [role="listbox"] {
+    background-color: var(--applied-background-default);
+}
+
+:root.udemy-dark-mode .my-courses__app [class*="search-my-courses--autosuggest--"] button[class*="autosuggest-module--clear-button--"] {
+    --ud-btn-color: var(--applied-text-link);
+    --ud-btn-focus-color: var(--applied-text-link);
+}
+
+:root.udemy-dark-mode .my-courses__app [class*="enrolled-course-card--container--"] button.ud-btn-white-solid.ud-btn-icon {
+    --ud-btn-color: var(--color-gray-650);
+    --ud-btn-focus-color: var(--color-gray-650);
+}
+
+:root.udemy-dark-mode [class*="app--sidebar-column--"]:has([data-purpose="sidebar"]),
+:root.udemy-dark-mode [data-purpose="sidebar"] [data-purpose="sidebar-content"] {
+    background-color: var(--applied-background-default);
+}
+
+:root.udemy-dark-mode [data-purpose="sidebar-content"]
+[data-purpose="curriculum-section-container"] .ud-accordion-panel-toggler {
+    background-color: var(--applied-background-pale);
+}
+
+:root.udemy-dark-mode [data-purpose="dashboard-overview-container"]
+:is([data-purpose="course-date"], [data-purpose="language"]) svg.ud-icon-color-neutral {
+    --applied-icon-neutral: var(--applied-text-subdued);
+}
+
+:root.udemy-dark-mode [data-purpose="dashboard-overview-container"]
+a.ud-btn-secondary[data-purpose="get-udemy-certificate"] {
+    --ud-btn-color: var(--applied-text-link);
+    --ud-btn-focus-color: var(--applied-text-link);
+    --ud-btn-border: 1px solid var(--applied-text-link);
+}
+
+:root.udemy-dark-mode [data-purpose="sidebar"] [class*="sidebar--close-btn-container--"] {
+    background-image: linear-gradient(to left, var(--applied-background-default) 75%, transparent);
+}
+
+:root.udemy-dark-mode [data-purpose="sidebar-content"] .item-link[data-purpose^="curriculum-item-"] {
+    color: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode [data-purpose="sidebar-content"]
+li:not([class*="curriculum-item-link--is-current--"]) .item-link[data-purpose^="curriculum-item-"]:hover {
+    background-color: var(--applied-background-pale);
+}
+
+:root.udemy-dark-mode [data-purpose="sidebar-content"]
+[class*="curriculum-item-link--is-current--"] .item-link[data-purpose^="curriculum-item-"] {
+    background-color: var(--applied-background-midtone);
+}
+
+:root.udemy-dark-mode [data-purpose="dashboard-overview-container"] [data-purpose="course-features"] a.ud-link-underline {
+    color: var(--applied-text-link);
+}
+
+:root.udemy-dark-mode [data-purpose="dashboard-overview-container"] [data-purpose="course-features"] a.ud-link-underline:hover {
+    color: color-mix(in oklch, var(--applied-text-link) 75%, var(--applied-text-default));
+}
+
+:root.udemy-dark-mode button.ud-btn-ghost[class*="course-overview--show-more-btn--"] {
+    --ud-btn-color: var(--applied-text-link);
+    --ud-btn-focus-color: color-mix(in oklch, var(--applied-text-link) 75%, var(--applied-text-default));
+}
+
+:root.udemy-dark-mode [data-purpose="sidebar"] [role="tab"]
+svg.ud-icon-color-info:has(use[href="#icon-sparkles"], use[*|href="#icon-sparkles"]) {
+    --applied-icon-info: var(--applied-text-link);
+}
+
+:root.udemy-dark-mode [data-purpose="sidebar"] [class*="learning-assistant-module--message-list--"] {
+    background-color: var(--applied-background-default);
+}
+
+:root.udemy-dark-mode [data-purpose="sidebar"] [class*="learning-assistant-module--message-list--"] button.ud-prompt {
+    --ud-prompt-btn-background-color: var(--applied-background-pale);
+    --ud-prompt-btn-focus-background-color: var(--applied-background-midtone);
+}
+
+:root.udemy-dark-mode [data-purpose="sidebar"] textarea[class*="message-input-module--text-area--"] {
+    background-color: var(--applied-background-pale);
+    color: var(--applied-text-default);
+    --applied-border-input-focus: var(--applied-text-link);
+}
+
+:root.udemy-dark-mode [data-purpose="sidebar"] textarea[class*="message-input-module--text-area--"]:focus {
+    border-color: var(--applied-text-link);
+}
+
+:root.udemy-dark-mode [data-purpose="sidebar"] [class*="file-uploader-input-module--upload-button--"] svg.ud-icon-color-neutral {
+    --applied-icon-neutral: var(--applied-text-subdued);
+}
+
+:root.udemy-dark-mode [data-purpose="sidebar"] [class*="assistant-greeting-module--heading--"] {
+    background-image: none;
+    background-clip: border-box;
+    color: var(--applied-text-link);
+    -webkit-text-fill-color: currentColor;
+}
+
+:root.udemy-dark-mode [data-purpose="sidebar"] [class*="assistant-greeting-module--legal-copy--"] a.ud-link-underline {
+    color: var(--applied-text-link);
+}
+
+:root.udemy-dark-mode [data-purpose="sidebar"] [class*="assistant-greeting-module--legal-copy--"] a.ud-link-underline:hover {
+    color: color-mix(in oklch, var(--applied-text-link) 75%, var(--applied-text-default));
+}
+
+:root.udemy-dark-mode [data-purpose="dashboard-overview-container"] [data-purpose="rating-number"] {
+    color: var(--applied-icon-star);
+}
+
+:root.udemy-dark-mode [data-purpose="context-menu-options"][role="menu"] svg.ud-icon-color-neutral.ud-block-list-item-icon {
+    --applied-icon-neutral: var(--applied-text-subdued);
+}
+
+:root.udemy-dark-mode [data-purpose="curriculum-item-viewer-content"]:has([class*="coding-exercise--coding-exercise--"]),
+:root.udemy-dark-mode [data-purpose="curriculum-item-viewer-content"] [class*="coding-exercise--coding-exercise--"],
+:root.udemy-dark-mode [data-purpose="curriculum-item-viewer-content"] footer:has([class*="coding-exercise--ce-tag--"]),
+:root.udemy-dark-mode [data-purpose="curriculum-item-viewer-content"]:has([class*="quiz-page-layout--container--"]),
+:root.udemy-dark-mode [data-purpose="curriculum-item-viewer-content"] [class*="quiz-page-layout--container--"],
+:root.udemy-dark-mode [data-purpose="curriculum-item-viewer-content"] [class*="quiz-page-layout--container--"] > footer[class*="curriculum-item-footer--footer--"] {
+    background-color: var(--applied-background-default);
+}
+
+:root.udemy-dark-mode [data-purpose="editor-container"] button.ud-btn-white-solid[data-purpose="check-button"] {
+    color: var(--color-gray-650);
+    --ud-btn-color: var(--color-gray-650);
+    --ud-btn-focus-color: var(--color-gray-650);
+}
+
+:root.udemy-dark-mode [data-purpose="editor-container"] button.ud-btn-white-solid[data-purpose="check-button"] [class*="editor-footer--check-text--"] {
+    color: inherit;
+}
+
+:root.udemy-dark-mode [class*="coding-exercise--coding-exercise--"] [class*="problem-container--content--"]::after {
+    background-image: linear-gradient(transparent 0%, var(--applied-background-default) 100%);
+}
+
+:root.udemy-dark-mode [data-purpose="curriculum-item-viewer-content"]
+footer:has([class*="coding-exercise--ce-tag--"])
+button:is([class*="curriculum-item-controls--control-bar-btn--"], [data-purpose="theatre-mode-toggle-button"]),
+:root.udemy-dark-mode [data-purpose="curriculum-item-viewer-content"]:has([class*="quiz-page-layout--container--"])
+footer button:is([class*="curriculum-item-controls--control-bar-btn--"], [data-purpose="theatre-mode-toggle-button"]) {
+    color: var(--applied-text-subdued);
+}
+
+:root.udemy-dark-mode [data-purpose="curriculum-item-viewer-content"]
+footer:has([class*="coding-exercise--ce-tag--"])
+button:is([class*="curriculum-item-controls--control-bar-btn--"], [data-purpose="theatre-mode-toggle-button"]):is(:hover, :focus-visible),
+:root.udemy-dark-mode [data-purpose="curriculum-item-viewer-content"]:has([class*="quiz-page-layout--container--"])
+footer button:is([class*="curriculum-item-controls--control-bar-btn--"], [data-purpose="theatre-mode-toggle-button"]):is(:hover, :focus-visible) {
+    color: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode [class*="problem-container--content--"] button[data-purpose="close-button"] svg.ud-icon-color-neutral {
+    --applied-icon-neutral: var(--applied-text-subdued);
+}
+
+:root.udemy-dark-mode [data-purpose="sidebar"] [class*="message-input-module--container--"]
+[class*="alert-banner-module--alert-banner-information--"] {
+    background-color: var(--applied-background-pale);
+}
+
+:root.udemy-dark-mode [data-purpose="sidebar"] [class*="message-input-module--container--"]
+[class*="alert-banner-module--alert-banner-information--"] svg.ud-icon-color-info {
+    --applied-icon-info: var(--applied-text-link);
+}
+
+:root.udemy-dark-mode section[aria-label="Marketing notification from Udemy"] > [class*="smart-bar-fixed-height_smart-bar-fixed-height__"],
+:root.udemy-dark-mode .root-container section[aria-label="Marketing notification from Udemy"] > [class*="_smart-bar-fixed-height_"] {
+    background-color: var(--applied-background-pale);
+    color: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode main [class*="course-badges_subscription_badge__"] {
+    background-color: var(--color-purple-400);
+}
+
+:root.udemy-dark-mode :is(.quiz-page-content, [class*="results-page--results-page--"]) pre.prettyprint,
+:root.udemy-dark-mode :is(.quiz-page-content, [class*="results-page--results-page--"]) .rt-scaffolding :not(pre) > code {
+    background-color: var(--applied-background-pale);
+    color: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode :is(.quiz-page-content, [class*="results-page--results-page--"]) pre.prettyprint :is(.pln, .pun, .opn, .clo) {
+    color: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode :is(.quiz-page-content, [class*="results-page--results-page--"]) pre.prettyprint .lit {
+    color: var(--color-purple-150);
+}
+
+:root.udemy-dark-mode :is(.quiz-page-content, [class*="results-page--results-page--"]) pre.prettyprint .com {
+    color: var(--applied-text-subdued);
+}
+
+:root.udemy-dark-mode .quiz-page-content label[class*="mc-quiz-answer--answer--"]
+input[type="radio"]:not(:checked):not(:disabled) ~ .ud-fake-toggle-radio {
+    border-color: var(--color-gray-300);
+}
+
+:root.udemy-dark-mode .quiz-page-content label[class*="mc-quiz-answer--answer--"]
+input[type="radio"]:checked:not(:disabled) ~ .ud-fake-toggle-radio {
+    border-color: var(--applied-text-link);
+}
+
+:root.udemy-dark-mode [class*="quiz-page-layout--container--"] button[data-purpose="next-question-button"]:disabled {
+    --ud-btn-background-color: var(--color-purple-400);
+}
+
+:root.udemy-dark-mode .quiz-page-content label[class*="mc-quiz-answer--incorrect--"] {
+    background-color: color-mix(in oklch, var(--color-red-500) 20%, var(--applied-background-default));
+    color: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode .quiz-page-content label[class*="mc-quiz-answer--incorrect--"] .ud-toggle-input-block-outline {
+    border-color: var(--color-red-200);
+}
+
+:root.udemy-dark-mode .quiz-page-content [class*="mc-quiz-answer--checked-feedback--"][class*="mc-quiz-answer--negative--"] {
+    color: var(--color-red-200);
+}
+
+:root.udemy-dark-mode .quiz-page-content [class*="mc-quiz-answer--checked-feedback--"][class*="mc-quiz-answer--negative--"] svg.ud-icon-color-negative {
+    --applied-icon-negative: var(--color-red-200);
+}
+
+:root.udemy-dark-mode .quiz-page-content
+label[class*="mc-quiz-answer--answer--"]:not([class*="mc-quiz-answer--incorrect--"], [class*="mc-quiz-answer--correct--"]):has(input:not(:disabled)):hover {
+    background-color: var(--applied-background-pale);
+}
+
+:root.udemy-dark-mode .quiz-page-content [class*="related-lecture--related-lecture--"] button.ud-btn-link {
+    color: var(--applied-text-link);
+}
+
+:root.udemy-dark-mode .quiz-page-content [class*="related-lecture--related-lecture--"] button.ud-btn-link:is(:hover, :focus-visible) {
+    color: color-mix(in oklch, var(--applied-text-link) 75%, var(--applied-text-default));
+}
+
+:root.udemy-dark-mode .quiz-page-content label[class*="mc-quiz-answer--correct--"] {
+    background-color: color-mix(in oklch, var(--color-green-500) 40%, var(--applied-background-default));
+    color: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode .quiz-page-content label[class*="mc-quiz-answer--correct--"] .ud-toggle-input-block-outline {
+    border-color: var(--color-green-200);
+}
+
+:root.udemy-dark-mode .quiz-page-content [class*="mc-quiz-answer--checked-feedback--"][class*="mc-quiz-answer--positive--"] {
+    color: var(--color-green-200);
+}
+
+:root.udemy-dark-mode .quiz-page-content [class*="mc-quiz-answer--checked-feedback--"][class*="mc-quiz-answer--positive--"] svg.ud-icon-color-positive {
+    --applied-icon-positive: var(--color-green-200);
+}
+
+:root.udemy-dark-mode [class*="results-page--results-page--"] button.ud-btn-link[class*="question-list--inline--"] {
+    color: var(--applied-text-link);
+}
+
+:root.udemy-dark-mode [class*="results-page--results-page--"] button.ud-btn-link[class*="question-list--inline--"]:is(:hover, :focus-visible) {
+    color: color-mix(in oklch, var(--applied-text-link) 75%, var(--applied-text-default));
+}
+
+:root.udemy-dark-mode [class*="results-page--results-page--"] [data-purpose="correct-section"] svg.ud-icon-color-positive {
+    --applied-icon-positive: var(--color-green-200);
+}
+
+:root.udemy-dark-mode [class*="results-page--results-page--"] [data-purpose="incorrect-section"] svg.ud-icon-color-negative {
+    --applied-icon-negative: var(--color-red-200);
+}
+
+:root.udemy-dark-mode [class*="results-page--results-page--"]
+button.ud-btn-link [data-purpose="safely-set-inner-html:question-list:prompt-plain-text"] {
+    color: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode [class*="results-page--results-page--"]
+button.ud-btn-link:is(:hover, :focus-visible) [data-purpose="safely-set-inner-html:question-list:prompt-plain-text"],
+:root.udemy-dark-mode [class*="results-page--results-page--"]
+button.ud-btn-link [data-purpose="safely-set-inner-html:question-list:prompt-plain-text"] > p {
+    color: inherit;
+}
+
+:root.udemy-dark-mode [class*="results-page--results-page--"]
+[class*="results-page--result-title--"] svg.ud-icon-color-neutral {
+    --applied-icon-neutral: var(--applied-text-subdued);
+}
+
+:root.udemy-dark-mode .quiz-page-content
+[class*="mc-quiz-answer--answer-inner--"] button.ud-btn-link:has(svg.ud-icon-color-info) {
+    color: var(--applied-text-link);
+    --applied-icon-info: var(--applied-text-link);
+}
+
+:root.udemy-dark-mode .quiz-page-content
+[class*="mc-quiz-answer--answer-inner--"] button.ud-btn-link:has(svg.ud-icon-color-info):is(:hover, :focus-visible) {
+    color: color-mix(in oklch, var(--applied-text-link) 75%, var(--applied-text-default));
+}
+
+:root.udemy-dark-mode [data-purpose="sidebar"] [class*="learning-assistant-module--message-list--"]
+[class*="separator-module--children--"] {
+    background-color: var(--applied-background-default);
+    color: var(--applied-text-subdued);
+}
+
+:root.udemy-dark-mode [data-purpose="sidebar"] [class*="learning-assistant-module--message-list--"]
+hr[class*="separator-module--hr--"] {
+    background-color: var(--applied-border-default);
+}
+
+:root.udemy-dark-mode [data-purpose="sidebar"] [class*="composite-message-module--message-items-container-assistant--"]
+[class*="message-bubble-module--bubble--"] {
+    background-color: var(--applied-background-pale);
+    color: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode [data-purpose="sidebar"] [class*="learning-assistant-module--message-list--"]
+[class*="message-bubble-module--user--"] {
+    background-color: var(--color-purple-550);
+    color: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode [data-purpose="sidebar"] [class*="composite-message-module--message-items-container-assistant--"]
+button.ud-btn-ghost.ud-btn-icon {
+    --ud-btn-color: var(--applied-text-link);
+    --ud-btn-focus-color: var(--applied-text-link);
+    --ud-btn-focus-background-color: var(--applied-background-midtone);
+}
+
+:root.udemy-dark-mode header.ud-header .ud-header-menu [class*="panel-menu_footer__"]:has(a.ud-btn-primary[class*="panel-menu_cta__"], a[href="/user/view-notifications/"]) {
+    background-color: var(--applied-background-default);
+}
+
+:root.udemy-dark-mode header.ud-header [class*="notification-items_footer-btns__"] button.ud-btn-ghost[class*="panel-menu_cta__"] {
+    --ud-btn-color: var(--applied-text-link);
+    --ud-btn-focus-color: var(--applied-text-link);
+    --ud-btn-focus-background-color: var(--applied-background-midtone);
+}
+
+:root.udemy-dark-mode [class*="shopping-item_vertical-actions__"] > button.ud-btn-ghost {
+    --ud-btn-color: var(--applied-text-link);
+    --ud-btn-focus-color: color-mix(in oklch, var(--applied-text-link) 75%, var(--applied-text-default));
+}
+
+:root.udemy-dark-mode .root-container.ud-color-scheme-light:has(main[data-purpose="search-results"]),
+:root.udemy-dark-mode main[data-purpose="search-results"] [class*="filter-drawer-module-scss-module__"][class*="__side-drawer"] {
+    background-color: var(--applied-background-default);
+    color: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode main[data-purpose="search-results"] .ud-text-md[class*="_description_"] {
+    color: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode main[data-purpose="search-results"] [data-purpose="ai-summary"],
+:root.udemy-dark-mode main[data-purpose="search-results"] [class*="_bundle-common-instructor_"] {
+    background-color: var(--applied-background-pale);
+}
+
+:root.udemy-dark-mode main[data-purpose="search-results"] [data-purpose="ai-summary"] a.ud-btn-secondary {
+    --ud-btn-color: var(--applied-text-link);
+    --ud-btn-focus-color: var(--applied-text-link);
+    --ud-btn-focus-background-color: var(--applied-background-midtone);
+    --ud-btn-border: 1px solid var(--applied-text-link);
+}
+
+:root.udemy-dark-mode main[data-purpose="search-results"] [class*="_carousel-content_"]
+:is([class*="_next-button_"], [class*="_prev-button_"], [class*="_previous-button_"]) > button.ud-btn-knockout-solid {
+    --ud-btn-background-color: var(--applied-background-pale);
+    --ud-btn-focus-background-color: var(--applied-background-midtone);
+    --ud-btn-color: var(--applied-text-default);
+    --ud-btn-focus-color: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode:has(main[data-purpose="search-results"]) [class*="_popover-content-renderer_"]
+.ud-color-scheme-light:is([class*="_popover_"], [class*="_arrow_"]) {
+    background-color: var(--applied-background-pale);
+    color: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode:has(main[data-purpose="search-results"]) [class*="_popover-content-renderer_"]
+[class*="_popover-content_"] svg.ud-icon-color-neutral {
+    --applied-icon-neutral: var(--applied-text-subdued);
+}
+
+:root.udemy-dark-mode:has(main[data-purpose="search-results"]) [class*="_popover-content-renderer_"]
+[class*="_popover-content_"] [class*="_status_"] {
+    color: var(--color-green-200);
+}
+
+:root.udemy-dark-mode:has(main[data-purpose="search-results"]) [class*="_popover-content-renderer_"]
+.ud-color-scheme-light[class*="_arrow_"]::before,
+:root.udemy-dark-mode:has(main[data-purpose="search-results"]) [class*="_popover-content-renderer_"]
+.ud-color-scheme-light[class*="_arrow_"]::after {
+    background-color: var(--applied-background-pale);
+}
+
+:root.udemy-dark-mode [class*="students-also-bought-module-scss-module__"][class*="__container"]
+[class*="_ribbon_"]:has([data-purpose="rating-number"], use[*|href="#icon-people"]) {
+    background-color: var(--applied-background-pale);
+    color: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode [class*="students-also-bought-module-scss-module__"][class*="__container"]
+[class*="_ribbon_"] [data-purpose="rating-number"] {
+    color: var(--applied-icon-star);
+}
+
+:root.udemy-dark-mode:has(.ud-component--marketplace-checkout--app) [class*="minimal-header-module--header--"],
+:root.udemy-dark-mode .ud-component--marketplace-checkout--app main[class*="marketplace-checkout--checkout-overview--"] {
+    background-color: var(--applied-background-default);
+}
+
+:root.udemy-dark-mode .ud-component--marketplace-checkout--app aside[class*="marketplace-checkout--checkout-summary--"] {
+    background-color: var(--applied-background-pale);
+}
+
+:root.udemy-dark-mode .ud-component--marketplace-checkout--app :is(select.ud-select, input.ud-text-input) {
+    background-color: var(--applied-background-pale);
+    color: var(--applied-text-default);
+    border-color: var(--color-gray-300);
+    --applied-border-input-focus: var(--applied-text-link);
+}
+
+:root.udemy-dark-mode .ud-component--marketplace-checkout--app :is(select.ud-select, input.ud-text-input):focus {
+    border-color: var(--applied-text-link);
+}
+
+:root.udemy-dark-mode .ud-component--marketplace-checkout--app [class*="payment-method--secure-connection--"] {
+    color: var(--applied-text-subdued);
+}
+
+:root.udemy-dark-mode .ud-component--marketplace-checkout--app [class*="marketplace-checkout--marketplace-checkout-app--"] {
+    background-image: linear-gradient(90deg, var(--applied-background-default) 60%, var(--applied-background-pale) 60%);
+}
+
+:root.udemy-dark-mode .ud-component--marketplace-checkout--app [class*="payment-method--payment-method-panel--"] > .ud-accordion-panel-toggler {
+    background-color: var(--applied-background-pale);
+}
+
+:root.udemy-dark-mode .ud-component--marketplace-checkout--app [class*="order-items-list--shopping-list-item-summary--"] > div,
+:root.udemy-dark-mode .ud-component--marketplace-checkout--app [class*="order-items-list--purchase-price-text--"] {
+    color: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode .ud-component--marketplace-checkout--app [class*="order-items-list--purchase-price-text--"] s,
+:root.udemy-dark-mode .ud-component--marketplace-checkout--app [class*="checkout-terms--checkout-term--"] {
+    color: var(--applied-text-subdued);
+}
+
+:root.udemy-dark-mode .ud-component--marketplace-checkout--app [class*="checkout-terms--checkout-term--"] a {
+    color: var(--applied-text-link);
+}
+
+:root.udemy-dark-mode .ud-component--marketplace-checkout--app
+:is(.ud-select-icon-container, [class*="payment-method--secure-connection--"]) svg.ud-icon-color-neutral {
+    --applied-icon-neutral: var(--applied-text-subdued);
+}
+
+:root.udemy-dark-mode .ud-component--marketplace-checkout--app [class*="checkout-terms--checkout-purchase-term--"] a[href$="/terms/terms-of-use/"],
+:root.udemy-dark-mode [data-purpose="safely-set-inner-html:terms-page"] a.link {
+    color: var(--applied-text-link);
+}
+
+:root.udemy-dark-mode .ud-component--marketplace-checkout--app [class*="checkout-terms--checkout-purchase-term--"] a[href$="/terms/terms-of-use/"]:is(:hover, :focus-visible),
+:root.udemy-dark-mode [data-purpose="safely-set-inner-html:terms-page"] a.link:is(:hover, :focus-visible) {
+    color: color-mix(in oklch, var(--applied-text-link) 75%, var(--applied-text-default));
+}
+
+:root.udemy-dark-mode .ud-component--cart-success--app > [class*="styles--success--"],
+:root.udemy-dark-mode .ud-component--cart-success--app [class*="styles--success-header--"] {
+    background-color: var(--applied-background-default);
+}
+
+:root.udemy-dark-mode .ud-component--cart-success--app [class*="alert-banner-module--alert-banner-success--"] {
+    background-color: var(--applied-background-pale);
+}
+
+:root.udemy-dark-mode .ud-component--cart-success--app [class*="alert-banner-module--alert-banner-success--"] svg.ud-icon-color-positive {
+    --applied-icon-positive: var(--color-green-200);
+}
+
+:root.udemy-dark-mode .ud-component--cart-success--app [data-purpose="lead-success"] a {
+    color: var(--applied-text-link);
+}
+
+:root.udemy-dark-mode .ud-component--cart-success--app button.ud-carousel-pager-button.ud-btn-white-solid {
+    background-color: var(--applied-background-pale);
+}
+
+:root.udemy-dark-mode .ud-component--cart-success--app button.ud-carousel-pager-button.ud-btn-white-solid:hover {
+    background-color: var(--applied-background-midtone);
+}
+
+:root.udemy-dark-mode .ud-component--cart-success--app [class*="styles--course-taking-card--"] {
+    box-shadow: 0 0 0 1px var(--color-gray-300);
+}
+
+:root.udemy-dark-mode .ud-component--cart-success--app button.ud-carousel-pager-button.ud-btn-white-solid:not(:focus-visible) {
+    box-shadow: none;
+}
+
+:root.udemy-dark-mode [data-purpose="video-control-bar"] > [class*="shaka-control-bar-module--control-bar-container--"] {
+    background-image: linear-gradient(
+        to top,
+        rgb(20 23 28 / 70%) 0%,
+        rgb(20 23 28 / 57.3%) 19%,
+        rgb(20 23 28 / 42%) 34%,
+        rgb(20 23 28 / 29.6%) 47%,
+        rgb(20 23 28 / 21.8%) 56.5%,
+        rgb(20 23 28 / 14.9%) 65%,
+        rgb(20 23 28 / 9.7%) 73%,
+        rgb(20 23 28 / 5.8%) 80.2%,
+        rgb(20 23 28 / 3.3%) 86.1%,
+        rgb(20 23 28 / 1.6%) 91%,
+        rgb(20 23 28 / 0.6%) 95.2%,
+        rgb(20 23 28 / 0.3%) 98.2%,
+        rgb(20 23 28 / 0%) 100%
+    );
+}
+
+:root.udemy-dark-mode [data-purpose="sidebar-content"] [class*="curriculum-item-link--bottom-row--"]
+button.ud-btn-secondary:has(use[*|href="#icon-folder-open"]) {
+    --ud-btn-color: var(--applied-text-link);
+    --ud-btn-focus-color: var(--applied-text-link);
+    --ud-btn-focus-background-color: var(--applied-background-midtone);
+    --ud-btn-border: 1px solid var(--applied-text-link);
+}
+
+:root.udemy-dark-mode [data-purpose="sidebar-content"]
+input[type="checkbox"][data-purpose="progress-toggle-button"]:not(:checked):not(:focus-visible)
+~ .ud-fake-toggle-checkbox {
+    border-color: var(--color-gray-300);
+}
+
+:root.udemy-dark-mode [data-purpose="sidebar-content"]
+input[type="checkbox"][data-purpose="progress-toggle-button"]:not(:checked)
+~ .ud-fake-toggle-checkbox use {
+    visibility: hidden;
+}
+
+:root.udemy-dark-mode [data-purpose="curriculum-item-viewer-content"]:has([class*="text-viewer--container--"]),
+:root.udemy-dark-mode [data-purpose="curriculum-item-viewer-content"] [class*="text-viewer--container--"],
+:root.udemy-dark-mode [data-purpose="curriculum-item-viewer-content"]:has([class*="text-viewer--container--"])
+footer[class*="curriculum-item-footer--footer--"] {
+    background-color: var(--applied-background-default);
+}
+
+:root.udemy-dark-mode [data-purpose="curriculum-item-viewer-content"]:has([class*="text-viewer--container--"])
+footer button:is([class*="curriculum-item-controls--control-bar-btn--"], [data-purpose="theatre-mode-toggle-button"]) {
+    color: var(--applied-text-subdued);
+}
+
+:root.udemy-dark-mode [data-purpose="curriculum-item-viewer-content"] [class*="text-viewer--container--"] .rt-scaffolding a[href] {
+    color: var(--applied-text-link);
+}
+
+:root.udemy-dark-mode [data-purpose="curriculum-item-viewer-content"] [class*="text-viewer--container--"] .rt-scaffolding a[href]:is(:hover, :focus-visible) {
+    color: color-mix(in oklch, var(--applied-text-link) 75%, var(--applied-text-default));
+}
+
+:root.udemy-dark-mode .ud-component--teach-page--app {
+    background-color: var(--applied-background-default);
+}
+
+:root.udemy-dark-mode .ud-component--teach-page--app .teach-page__pale-container {
+    background-color: var(--applied-background-pale);
+}
+
+:root.udemy-dark-mode .ud-component--teach-page--app [class*="hero-header--billboard-container--"]::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(to right, rgb(0 0 0 / 75%) 0%, rgb(0 0 0 / 65%) 32%, transparent 70%);
+}
+
+:root.udemy-dark-mode .ud-component--teach-page--app [class*="hero-header--text-container--"] {
+    z-index: 1;
+}
+
+:root.udemy-dark-mode .ud-component--teach-page--app button.ud-carousel-pager-button.ud-btn-white-solid {
+    background-color: var(--applied-background-midtone);
+}
+
+:root.udemy-dark-mode .ud-component--teach-page--app button.ud-carousel-pager-button.ud-btn-white-solid:hover {
+    background-color: var(--applied-border-default);
+}
+
+:root.udemy-dark-mode .ud-component--teach-page--app a.ud-btn-ghost[class*="here-to-help--cta--"] {
+    --ud-btn-color: var(--applied-text-link);
+    --ud-btn-focus-color: var(--applied-text-link);
+}
+
+:root.udemy-dark-mode main:has([class*="plan-comparison_plan-comparison__"]) {
+    background-color: var(--applied-background-default);
+}
+
+:root.udemy-dark-mode main:has([class*="plan-comparison_plan-comparison__"]) [class*="learning-testimonial-card_card__"] {
+    background-color: var(--applied-background-pale);
+}
+
+:root.udemy-dark-mode main:has([class*="plan-comparison_plan-comparison__"]) [class*="partners-banner_heading__"] {
+    color: var(--applied-text-subdued);
+}
+
+:root.udemy-dark-mode main:has([class*="plan-comparison_plan-comparison__"]) [class*="learning-testimonial-card_card__"] [data-purpose="source-name"] {
+    color: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode main:has([class*="plan-comparison_plan-comparison__"]) a.ud-btn-white-solid[class*="grow-with-google-banner_subscription-cta-button__"] {
+    --ud-btn-color: var(--color-gray-650);
+    --ud-btn-focus-color: var(--color-gray-650);
+}
+
+:root.udemy-dark-mode main table[class*="comparison-matrix_matrix__"] > thead[class*="comparison-matrix_sticky__"] {
+    background-color: var(--applied-background-default);
+}
+
+:root.udemy-dark-mode main table[class*="comparison-matrix_matrix__"] > thead[class*="comparison-matrix_subhead__"],
+:root.udemy-dark-mode main table[class*="comparison-matrix_matrix__"] > tbody[class*="comparison-matrix_section__"] > tr:hover {
+    background-color: var(--applied-background-pale);
+}
+
+:root.udemy-dark-mode [class*="consumer-subscription-sticky-header_consumer-subscription-sticky-header__"]
+[class*="consumer-subscription-sticky-header_header__"] {
+    background-color: var(--applied-background-default);
+}
+
+:root.udemy-dark-mode main [class*="plan-catalog-preview_plan-catalog-preview-bg__"] {
+    background-color: var(--applied-background-pale) !important;
+}
+
+:root.udemy-dark-mode main [class*="plan-catalog-preview_plan-catalog-preview__"] button[data-purpose="outline-pill"][aria-pressed="false"] {
+    background-color: var(--applied-background-default) !important;
+    border-color: var(--color-gray-300);
+}
+
+:root.udemy-dark-mode main [class*="plan-catalog-preview_plan-catalog-preview__"] button[data-purpose="outline-pill"][aria-pressed="false"]:is(:hover, :focus-visible) {
+    background-color: var(--applied-background-midtone) !important;
+}
+
+:root.udemy-dark-mode main [class*="personal-plan-cards_"] [class*="plan-card_card-content__"] {
+    background-color: var(--applied-background-pale);
+}
+
+:root.udemy-dark-mode main [class*="personal-plan-cards_"]
+:is([class*="plan-card_card-header__"], [class*="plan-card_price-section__"]) {
+    background-color: var(--applied-background-midtone);
+}
+
+:root.udemy-dark-mode main [class*="personal-plan-cards_"] [class*="plan-card_highlighted__"]
+:is([class*="plan-card_card-header__"], [class*="plan-card_price-section__"]) {
+    background-color: var(--color-purple-550);
+}
+
+:root.udemy-dark-mode main [class*="personal-plan-cards_"]
+:is([class*="personal-plan-cards_title-accent__"], [class*="plan-card_subtitle__"]) {
+    color: var(--applied-text-link);
+}
+
+:root.udemy-dark-mode main:has([class*="personal-plan-cards_heading__"])
+[class*="questions-and-answers_answer__"] a[href] {
+    color: var(--applied-text-link);
+}
+
+:root.udemy-dark-mode main:has([class*="calp-hero_hero-title__"]) {
+    background-color: var(--applied-background-default);
+}
+
+:root.udemy-dark-mode main:has([class*="calp-hero_hero-title__"])
+:is([class*="academy-curriculum-container_academy-curriculum-container-wrapper__"], [class*="certificate_wrapper__"]) {
+    background-color: var(--applied-background-default);
+}
+
+:root.udemy-dark-mode main:has([class*="calp-hero_hero-title__"])
+:is(
+    [class*="calp-hero_hero-box__"],
+    [class*="step-card_card__"],
+    [class*="package-overview_course-stats-container__"],
+    [class*="academy-curriculum_curriculum-container__"],
+    [class*="certificate-banner_certificate-banner__"],
+    [class*="learning-testimonial-card_card__"]
+) {
+    background-color: var(--applied-background-pale);
+}
+
+:root.udemy-dark-mode main:has([class*="calp-hero_hero-title__"]) a[class*="topic-links_panel__"] {
+    color: var(--applied-text-link);
+}
+
+:root.udemy-dark-mode main:has([class*="calp-hero_hero-title__"]) a[class*="topic-links_panel__"]:is(:hover, :focus-visible) {
+    color: color-mix(in oklch, var(--applied-text-link) 75%, var(--applied-text-default));
+}
+
+:root.udemy-dark-mode main:has([class*="calp-hero_hero-title__"])
+:is(
+    [class*="academy-curriculum_course-count__"],
+    button[class*="academies-steps_content-link__"],
+    button[class*="academy-curriculum_content-lede-button__"],
+    button[class*="academies-faq_show-more-btn__"],
+    [data-purpose="safely-set-inner-html:learning-testimonial-card:source-title"] a
+) {
+    color: var(--applied-text-link);
+}
+
+:root.udemy-dark-mode main:has([class*="calp-hero_hero-title__"])
+:is(
+    [class*="package-overview_course-stat__"],
+    [class*="certificate-banner_banner-social-media__"],
+    [class*="academies-faq_faq-container__"]
+) svg.ud-icon-color-neutral:not([class*="package-overview_stat-icon-star__"]) {
+    --applied-icon-neutral: var(--applied-text-subdued);
+}
+
+:root.udemy-dark-mode main:has([class*="calp-hero_hero-title__"])
+:is(
+    [class*="calp-hero_exercise-info-icon__"],
+    [class*="package-overview_exercise-info-icon__"],
+    [class*="academy-curriculum_curriculum-container__"]
+) svg.ud-icon-color-subdued {
+    --applied-icon-subdued: var(--applied-text-subdued);
+}
+
+:root.udemy-dark-mode main:has([class*="calp-hero_hero-title__"])
+a.ud-btn-secondary[class*="in-demand-career_view-all-careers-link__"] {
+    --ud-btn-color: var(--applied-text-link);
+    --ud-btn-focus-color: var(--applied-text-link);
+    --ud-btn-focus-background-color: var(--applied-background-midtone);
+    --ud-btn-border: 1px solid var(--applied-text-link);
+}
+
+:root.udemy-dark-mode main:has([class*="calp-hero_hero-title__"]) [class*="academy-curriculum_title-number__"] {
+    color: var(--applied-text-link) !important;
+}
+
+:root.udemy-dark-mode main:has([class*="calp-hero_hero-title__"]) [class*="testimonials_"] img[src$="/quote.svg"] {
+    filter: brightness(0) invert(75%);
+}
+
+:root.udemy-dark-mode main:has([class*="calp-hero_hero-title__"])
+button.ud-carousel-pager-button.ud-btn-white-solid:not(:focus-visible) {
+    box-shadow: none;
+}
+
+:root.udemy-dark-mode main:has([class*="calp-hero_hero-title__"])
+a.ud-btn-secondary[class*="subcategory-content-panel_show-all-button__"] {
+    --ud-btn-color: var(--applied-text-link);
+    --ud-btn-focus-color: var(--applied-text-link);
+    --ud-btn-focus-background-color: var(--applied-background-midtone);
+    --ud-btn-border: 1px solid var(--applied-text-link);
+}
+
+:root.udemy-dark-mode main [class*="contextual-header_fill-background__"] {
+    background-color: var(--applied-background-pale);
+}
+
+:root.udemy-dark-mode main [class*="contextual-header_related-categories-container__"] a.ud-btn-secondary[class*="link-group_item__"] {
+    --ud-btn-background-color: var(--applied-background-default);
+    --ud-btn-focus-background-color: var(--applied-background-midtone);
+    background-color: var(--applied-background-default);
+}
+
+:root.udemy-dark-mode main [class*="contextual-header_related-categories-container__"] a.ud-btn-secondary[class*="link-group_item__"]:is(:hover, :focus-visible) {
+    background-color: var(--applied-background-midtone);
+}
+
+:root.udemy-dark-mode main :is([class*="topic_refund-notice__"], [class*="category_refund-notice__"]) [class*="alert-banner_alert-banner-information__"] {
+    background-color: var(--applied-background-pale);
+    color: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode main:has(:is([class*="topic_refund-notice__"], [class*="category_refund-notice__"])) select.ud-select[name="sort"][form="filter-form"] {
+    background-color: var(--applied-background-pale);
+    border-color: var(--applied-border-default);
+    color: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode main:has(:is([class*="topic_refund-notice__"], [class*="category_refund-notice__"]))
+.ud-compact-form-group:has(select.ud-select[name="sort"][form="filter-form"])
+.ud-compact-form-label-content {
+    background-color: var(--applied-background-pale);
+    color: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode main:has(:is([class*="topic_refund-notice__"], [class*="category_refund-notice__"]))
+.ud-select-container:has(select.ud-select[name="sort"][form="filter-form"])
+svg.ud-icon-color-neutral {
+    --applied-icon-neutral: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode [role="dialog"]:has(form[class*="collection-modal--form--"]) {
+    background-color: var(--applied-background-default);
+    color: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode form[class*="collection-modal--form--"]
+:is(.ud-text-input-container, textarea.ud-text-input) {
+    background-color: var(--applied-background-pale);
+    border-color: var(--applied-border-default);
+}
+
+:root.udemy-dark-mode form[class*="collection-modal--form--"] .ud-text-input {
+    color: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode form[class*="collection-modal--form--"] .ud-text-input::placeholder {
+    color: var(--applied-text-subdued);
+    opacity: 1;
+}
+
+:root.udemy-dark-mode [role="dialog"]:has(form[class*="collection-modal--form--"])
+:is(.ud-footer-btns .ud-btn-ghost, .ud-modal-close.ud-btn-ghost) {
+    --ud-btn-color: var(--applied-text-link);
+    --ud-btn-focus-color: var(--applied-text-link);
+    --ud-btn-focus-background-color: var(--applied-background-midtone);
+}
+
+:root.udemy-dark-mode [role="dialog"]:has(form[class*="collection-modal--form--"])
+.ud-modal-close svg.ud-icon-color-neutral {
+    --applied-icon-neutral: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode [class*="modal-module--dialog-container--"]:has(form[class*="collection-modal--form--"]) {
+    background-color: color-mix(in oklch, var(--applied-background-default) 80%, transparent);
+}
+
+:root.udemy-dark-mode form[class*="collection-modal--form--"]
+.ud-text-input-container:has(> input.ud-text-input),
+:root.udemy-dark-mode form[class*="collection-modal--form--"]
+.ud-text-input-container > input.ud-text-input {
+    background-color: var(--applied-background-pale) !important;
+}
+
+:root.udemy-dark-mode form[class*="collection-modal--form--"]
+.ud-text-input-container > input.ud-text-input {
+    color: var(--applied-text-default) !important;
+}
+
+:root.udemy-dark-mode form[class*="collection-modal--form--"]
+.ud-text-input-container > input.ud-text-input:autofill {
+    box-shadow: inset 0 0 0 100px var(--applied-background-pale);
+    -webkit-text-fill-color: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode form[class*="collection-modal--form--"]
+:is([class*="text-input-with-counter-module--counter--"], [class*="text-area-with-counter-module--counter--"]) {
+    background-color: var(--applied-background-pale);
+    color: var(--applied-text-subdued);
+}
+
+:root.udemy-dark-mode form[class*="collection-modal--form--"]
+.ud-text-input-container:has(> input.ud-text-input) > .ud-text-input-box {
+    background-color: var(--applied-background-pale);
+}
+
+:root.udemy-dark-mode body.my-courses #toaster
+:is([class*="alert-banner-module--alert-banner-success--"], [class*="alert-banner_alert-banner-success__"]) {
+    background-color: var(--applied-background-pale) !important;
+    color: var(--applied-text-default) !important;
+    border-color: var(--color-green-200);
+}
+
+:root.udemy-dark-mode body.my-courses #toaster svg.ud-icon-color-positive {
+    --applied-icon-positive: var(--color-green-200);
+}
+
+:root.udemy-dark-mode body.my-courses #toaster
+:is([class*="alert-banner-module--alert-banner-success--"], [class*="alert-banner_alert-banner-success__"])
+button.ud-btn {
+    --ud-btn-color: var(--color-green-200);
+    --ud-btn-focus-color: var(--color-green-200);
+    --ud-btn-focus-background-color: var(--applied-background-midtone);
+    --ud-btn-border: 1px solid var(--color-green-200);
+}
+
+:root.udemy-dark-mode main nav[class*="subcategory-link-bar_subcategory-link-bar__"] {
+    background-color: var(--applied-background-default);
+    box-shadow: none;
+}
+
+:root.udemy-dark-mode main nav[class*="subcategory-link-bar_subcategory-link-bar__"]
+a.ud-btn-ghost[class*="link-bar_nav-button__"] {
+    --ud-btn-color: var(--applied-text-default);
+    --ud-btn-focus-color: var(--applied-text-link);
+    --ud-btn-focus-background-color: var(--applied-background-midtone);
+    color: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode main nav[class*="subcategory-link-bar_subcategory-link-bar__"]
+a.ud-btn-ghost[class*="link-bar_nav-button__"]:is(:hover, :focus-visible, [aria-current="page"]) {
+    color: var(--applied-text-link);
+}
+
+:root.udemy-dark-mode main:has([class*="category_heading-primary__"])
+button.ud-btn-secondary[class*="filter-button_filter__"] {
+    --ud-btn-color: var(--applied-text-default);
+    --ud-btn-focus-color: var(--applied-text-default);
+    --ud-btn-border: 1px solid var(--applied-border-default);
+    background-color: var(--applied-background-pale);
+}
+
+:root.udemy-dark-mode main:has([class*="category_heading-primary__"])
+button.ud-btn-secondary[class*="filter-button_filter__"]:is(:hover, :focus-visible) {
+    background-color: var(--applied-background-midtone);
+}
+
+:root.udemy-dark-mode main:has([class*="category_heading-primary__"])
+button.ud-btn-secondary[class*="filter-button_filter__"] svg.ud-icon-color-neutral {
+    --applied-icon-neutral: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode main:has([class*="category_heading-primary__"])
+button.ud-carousel-pager-button.ud-btn-white-solid:not(:focus-visible) {
+    box-shadow: none;
+}
+
+:root.udemy-dark-mode main nav[class*="subcategory-link-bar_subcategory-link-bar__"]
+a.ud-btn-ghost[class*="link-bar_nav-button__"]
+> :is([class*="subcategory-link-bar_category__"], [class*="subcategory-link-bar_subcategory__"]) {
+    color: var(--applied-text-default) !important;
+}
+
+:root.udemy-dark-mode main nav[class*="subcategory-link-bar_subcategory-link-bar__"]
+a.ud-btn-ghost[class*="link-bar_nav-button__"]:is(:hover, :focus-visible, [aria-current="page"])
+> :is([class*="subcategory-link-bar_category__"], [class*="subcategory-link-bar_subcategory__"]) {
+    color: var(--applied-text-link) !important;
+}
