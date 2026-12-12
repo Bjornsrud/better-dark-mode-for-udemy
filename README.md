@@ -2,7 +2,14 @@
 
 I made this unofficial Chrome extension for my own use after running into issues with other Udemy dark mode extensions.
 
-In version 1.0.1, I tested the video player, sidebar, quizzes, coding exercises, purchases and checkout, recommandations, theme-pages, and creating and managing course lists. Those flows worked in my tests. I haven't tested Udemy Labs because it requires a subscription.
+## What's new in 1.2
+
+- Fixed the dark text and icons in the course reviews window. The "Show more reviews" button now matches the other buttons.
+- Fixed white text on a white background next to the checkbox on the Payment Methods page.
+
+## Testing
+
+I tested both fixes in Chrome. In version 1.0.1, I also tested the video player, sidebar, quizzes, coding exercises, purchases and checkout, recommendations, topic pages, and creating and managing course lists. I haven't tested Udemy Labs because it requires a subscription.
 
 ## Install in Chrome
 

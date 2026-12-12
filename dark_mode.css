@@ -180,6 +180,17 @@ svg.ud-icon-color-neutral {
     color: var(--applied-text-default);
 }
 
+:root.udemy-dark-mode .ud-modal[class*="reviews-modal-module-scss-module__"] {
+    --applied-text-default: var(--color-gray-100) !important;
+    --applied-text-subdued: var(--color-gray-300) !important;
+    color: var(--applied-text-default) !important;
+}
+
+:root.udemy-dark-mode .ud-modal[class*="reviews-modal-module-scss-module__"]
+button svg.ud-icon-color-neutral:has(use[*|href="#icon-more"], use[*|href="#icon-close"]) {
+    --applied-icon-neutral: var(--applied-text-default);
+}
+
 :root.udemy-dark-mode
 [class*="review-feedback-module-scss-module__"][class*="__feedback-actions"]
 svg.ud-icon-color-neutral {
@@ -189,6 +200,7 @@ svg.ud-icon-color-neutral {
 :root.udemy-dark-mode main [data-purpose="add-to-cart"] button.ud-btn-secondary.add-to-cart,
 :root.udemy-dark-mode button.ud-btn-secondary[data-purpose="add-to-cart-button"],
 :root.udemy-dark-mode button.ud-btn-secondary[data-purpose="show-reviews-modal-trigger-button"],
+:root.udemy-dark-mode button.ud-btn-secondary[data-purpose="show-more-review-button"],
 :root.udemy-dark-mode [class*="students-also-bought-module-scss-module__"] button.ud-btn-secondary[class*="_focusable-label_"],
 :root.udemy-dark-mode [data-purpose="course-curriculum"] button.ud-btn-secondary[data-purpose="show-more"],
 :root.udemy-dark-mode header [class*="_my-learning-dropdown_"] a.ud-btn-secondary[href="/"],
@@ -203,6 +215,7 @@ svg.ud-icon-color-neutral {
 }
 
 :root.udemy-dark-mode button.ud-btn-secondary[data-purpose="show-reviews-modal-trigger-button"]:hover,
+:root.udemy-dark-mode button.ud-btn-secondary[data-purpose="show-more-review-button"]:hover,
 :root.udemy-dark-mode [class*="students-also-bought-module-scss-module__"] button.ud-btn-secondary[class*="_focusable-label_"]:hover,
 :root.udemy-dark-mode [data-purpose="course-curriculum"] button.ud-btn-secondary[data-purpose="show-more"]:hover,
 :root.udemy-dark-mode header [class*="_my-learning-dropdown_"] a.ud-btn-secondary[href="/"]:hover,
@@ -668,6 +681,11 @@ button.ud-btn-ghost.ud-btn-icon {
 :root.udemy-dark-mode [class*="students-also-bought-module-scss-module__"][class*="__container"]
 [class*="_ribbon_"] [data-purpose="rating-number"] {
     color: var(--applied-icon-star);
+}
+
+:root.udemy-dark-mode label[class*="--payment-setting--checkbox--"] {
+    background-color: var(--applied-background-pale);
+    color: var(--applied-text-default);
 }
 
 :root.udemy-dark-mode:has(.ud-component--marketplace-checkout--app) [class*="minimal-header-module--header--"],
