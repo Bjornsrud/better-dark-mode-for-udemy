@@ -29,19 +29,19 @@
     color: var(--applied-text-default) !important;
 }
 
-:root.udemy-dark-mode .js-drawer:has([class*="mobile-nav_"]),
-:root.udemy-dark-mode .js-drawer[class*="mobile-nav_"] {
+:root.udemy-dark-mode .js-drawer:has(:is([class*="mobile-nav_"], [class*="mobile-nav-module--"])),
+:root.udemy-dark-mode .js-drawer:is([class*="mobile-nav_"], [class*="mobile-nav-module--"]) {
     background-color: var(--applied-background-default);
     color: var(--applied-text-default);
     --applied-icon-neutral: var(--applied-text-subdued);
 }
 
-:root.udemy-dark-mode .js-drawer:has([class*="mobile-nav_"]) button[class*="side-drawer_close-btn"] {
+:root.udemy-dark-mode .js-drawer:has(:is([class*="mobile-nav_"], [class*="mobile-nav-module--"])) button:is([class*="side-drawer_close-btn"], [class*="side-drawer-module--close-btn--"]) {
     background-color: var(--applied-background-pale);
     color: var(--applied-text-default);
 }
 
-:root.udemy-dark-mode .ud-btn[class*="full-page-overlay"]:has(~ .js-drawer [class*="mobile-nav_"]) {
+:root.udemy-dark-mode .ud-btn[class*="full-page-overlay"]:has(~ .js-drawer :is([class*="mobile-nav_"], [class*="mobile-nav-module--"])) {
     background-color: rgb(0 0 0 / 60%);
 }
 
@@ -93,11 +93,26 @@
     background-color: var(--applied-background-midtone);
 }
 
-:root.udemy-dark-mode main button.ud-carousel-pager-button.ud-btn-white-solid {
+:root.udemy-dark-mode .ud-component--home--logout [class*="ufb-banner--inner-text-container--"] {
+    background-color: var(--applied-background-pale);
+    color: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode :is(.ud-component--home--logout, .ud-component--course-taking--app) .ud-tabs-nav-buttons button[class*="horizontal-scroller-module--scroller-button--"] {
+    background: var(--applied-background-pale);
+    --ud-btn-color: var(--applied-text-link);
+    --ud-btn-focus-color: var(--applied-text-link);
+}
+
+:root.udemy-dark-mode :is(.ud-component--home--logout, .ud-component--course-taking--app) .ud-tabs-nav-buttons button[class*="horizontal-scroller-module--scroller-button--"]:hover {
+    background-color: var(--applied-background-midtone);
+}
+
+:root.udemy-dark-mode :is(main, .ud-component--home--logout) button.ud-carousel-pager-button.ud-btn-white-solid {
     background-color: var(--applied-background-pale);
 }
 
-:root.udemy-dark-mode main button.ud-carousel-pager-button.ud-btn-white-solid:hover {
+:root.udemy-dark-mode :is(main, .ud-component--home--logout) button.ud-carousel-pager-button.ud-btn-white-solid:hover {
     background-color: var(--applied-background-midtone);
 }
 
@@ -218,7 +233,7 @@ svg.ud-icon-color-neutral {
 :root.udemy-dark-mode main [data-purpose="add-to-cart"] button.ud-btn-secondary.add-to-cart,
 :root.udemy-dark-mode button.ud-btn-secondary[data-purpose="add-to-cart-button"],
 :root.udemy-dark-mode button.ud-btn-secondary[data-purpose="show-reviews-modal-trigger-button"],
-:root.udemy-dark-mode [class*="mobile-nav_"] button.ud-btn-secondary,
+:root.udemy-dark-mode :is([class*="mobile-nav_"], [class*="mobile-nav-module--"]) button.ud-btn-secondary,
 :root.udemy-dark-mode .ud-component--subscription-checkout-v2--personal-plan-subscription-checkout button.ud-btn-secondary,
 :root.udemy-dark-mode button.ud-btn-secondary[data-purpose="show-more-review-button"],
 :root.udemy-dark-mode [class*="students-also-bought-module-scss-module__"] button.ud-btn-secondary[class*="_focusable-label_"],
@@ -235,7 +250,7 @@ svg.ud-icon-color-neutral {
 }
 
 :root.udemy-dark-mode button.ud-btn-secondary[data-purpose="show-reviews-modal-trigger-button"]:hover,
-:root.udemy-dark-mode [class*="mobile-nav_"] button.ud-btn-secondary:hover,
+:root.udemy-dark-mode :is([class*="mobile-nav_"], [class*="mobile-nav-module--"]) button.ud-btn-secondary:hover,
 :root.udemy-dark-mode .ud-component--subscription-checkout-v2--personal-plan-subscription-checkout button.ud-btn-secondary:hover,
 :root.udemy-dark-mode button.ud-btn-secondary[data-purpose="show-more-review-button"]:hover,
 :root.udemy-dark-mode [class*="students-also-bought-module-scss-module__"] button.ud-btn-secondary[class*="_focusable-label_"]:hover,
@@ -311,7 +326,15 @@ svg.ud-icon-color-neutral {
     background-color: var(--applied-background-default);
 }
 
-:root.udemy-dark-mode [data-purpose="sidebar-content"]
+:root.udemy-dark-mode [data-purpose="curriculum-section-container"] svg.ud-icon-color-neutral {
+    --applied-icon-neutral: var(--applied-text-subdued);
+}
+
+:root.udemy-dark-mode [data-purpose="curriculum-section-container"] [class*="curriculum-item-link--metadata--"] {
+    color: var(--applied-text-subdued);
+}
+
+:root.udemy-dark-mode :is([data-purpose="sidebar-content"], [data-purpose="tab-container"])
 [data-purpose="curriculum-section-container"] .ud-accordion-panel-toggler {
     background-color: var(--applied-background-pale);
 }
@@ -332,16 +355,16 @@ a.ud-btn-secondary[data-purpose="get-udemy-certificate"] {
     background-image: linear-gradient(to left, var(--applied-background-default) 75%, transparent);
 }
 
-:root.udemy-dark-mode [data-purpose="sidebar-content"] .item-link[data-purpose^="curriculum-item-"] {
+:root.udemy-dark-mode :is([data-purpose="sidebar-content"], [data-purpose="tab-container"]) .item-link[data-purpose^="curriculum-item-"] {
     color: var(--applied-text-default);
 }
 
-:root.udemy-dark-mode [data-purpose="sidebar-content"]
+:root.udemy-dark-mode :is([data-purpose="sidebar-content"], [data-purpose="tab-container"])
 li:not([class*="curriculum-item-link--is-current--"]) .item-link[data-purpose^="curriculum-item-"]:hover {
     background-color: var(--applied-background-pale);
 }
 
-:root.udemy-dark-mode [data-purpose="sidebar-content"]
+:root.udemy-dark-mode :is([data-purpose="sidebar-content"], [data-purpose="tab-container"])
 [class*="curriculum-item-link--is-current--"] .item-link[data-purpose^="curriculum-item-"] {
     background-color: var(--applied-background-midtone);
 }
@@ -711,6 +734,24 @@ button.ud-btn-ghost.ud-btn-icon {
     color: var(--applied-text-default);
 }
 
+:root.udemy-dark-mode .ud-component--passwordless-auth--app [class*="auth-form-image-wrapper"] img {
+    filter: invert(85%) hue-rotate(180deg);
+}
+
+:root.udemy-dark-mode .ud-component--passwordless-auth--app [class*="other-options-button-module--other-options-button--"] {
+    background-color: var(--applied-background-pale);
+    color: var(--applied-text-default);
+    border-color: var(--applied-border-default);
+}
+
+:root.udemy-dark-mode .ud-component--passwordless-auth--app [class*="other-options-button-module--other-options-button--"] a {
+    color: var(--applied-text-link);
+}
+
+:root.udemy-dark-mode .ud-component--passwordless-auth--app [class*="other-options-button-module--other-options-button--"] a:is(:hover, :focus-visible) {
+    color: color-mix(in oklch, var(--applied-text-link) 75%, var(--applied-text-default));
+}
+
 :root.udemy-dark-mode .ud-component--passwordless-auth--app .ud-compact-form-control-container {
     background-color: var(--applied-background-pale) !important;
 }
@@ -881,7 +922,7 @@ button.ud-btn-ghost.ud-btn-icon {
     );
 }
 
-:root.udemy-dark-mode [data-purpose="sidebar-content"] [class*="curriculum-item-link--bottom-row--"]
+:root.udemy-dark-mode :is([data-purpose="sidebar-content"], [data-purpose="tab-container"]) [class*="curriculum-item-link--bottom-row--"]
 button.ud-btn-secondary:has(use[*|href="#icon-folder-open"]) {
     --ud-btn-color: var(--applied-text-link);
     --ud-btn-focus-color: var(--applied-text-link);
@@ -889,13 +930,13 @@ button.ud-btn-secondary:has(use[*|href="#icon-folder-open"]) {
     --ud-btn-border: 1px solid var(--applied-text-link);
 }
 
-:root.udemy-dark-mode [data-purpose="sidebar-content"]
+:root.udemy-dark-mode :is([data-purpose="sidebar-content"], [data-purpose="tab-container"])
 input[type="checkbox"][data-purpose="progress-toggle-button"]:not(:checked):not(:focus-visible)
 ~ .ud-fake-toggle-checkbox {
     border-color: var(--color-gray-300);
 }
 
-:root.udemy-dark-mode [data-purpose="sidebar-content"]
+:root.udemy-dark-mode :is([data-purpose="sidebar-content"], [data-purpose="tab-container"])
 input[type="checkbox"][data-purpose="progress-toggle-button"]:not(:checked)
 ~ .ud-fake-toggle-checkbox use {
     visibility: hidden;
@@ -1216,6 +1257,7 @@ svg.ud-icon-color-neutral {
     background-color: var(--applied-background-pale);
 }
 
+:root.udemy-dark-mode .ud-component--home--logout [class*="logout-alert--logout-alert--"],
 :root.udemy-dark-mode body.my-courses #toaster
 :is([class*="alert-banner-module--alert-banner-success--"], [class*="alert-banner_alert-banner-success__"]) {
     background-color: var(--applied-background-pale) !important;
@@ -1223,6 +1265,7 @@ svg.ud-icon-color-neutral {
     border-color: var(--color-green-200);
 }
 
+:root.udemy-dark-mode .ud-component--home--logout svg.ud-icon-color-positive,
 :root.udemy-dark-mode body.my-courses #toaster svg.ud-icon-color-positive {
     --applied-icon-positive: var(--color-green-200);
 }
