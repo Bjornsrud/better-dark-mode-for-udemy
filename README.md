@@ -2,7 +2,14 @@
 
 I made this unofficial Chrome extension for my own use after running into issues with other Udemy dark mode extensions.
 
-## What's new in 1.21
+## What's new in 1.22
+
+- Improved contrast for the logout confirmation, promotional banner and navigation arrows on the logout page.
+- Fixed the navigation menu when signed out.
+- Made the illustration above the login form and the links below "Continue" easier to see.
+- Fixed the Course content tab on narrow screens. Section headings, lessons, progress checkboxes and Resources buttons now follow the same dark theme as the sidebar. The tab navigation arrows also have a dark background.
+
+## Previous fixes in 1.21
 
 - The email and security code fields now have dark backgrounds so you can read the labels and what you type.
 - Fixed light text on a light background at the bottom of the login form.
@@ -19,7 +26,7 @@ I made this unofficial Chrome extension for my own use after running into issues
 
 ## Testing
 
-I checked the header icons and navigation menu in Chrome on Linux for version 1.21. I also tested both fixes from version 1.2 in Chrome. In version 1.0.1, I also tested the video player, sidebar, quizzes, coding exercises, purchases and checkout, recommendations, topic pages, and creating and managing course lists. I haven't tested Udemy Labs because it requires a subscription.
+I tested the login and logout pages and the Course content tab in a narrow Chrome window on Linux. Earlier checks covered navigation, course reviews, payment settings, the video player, quizzes, coding exercises, checkout, recommendations, topic pages and course lists. I haven't tested Udemy Labs because it requires a subscription.
 
 ## Install in Chrome
 
