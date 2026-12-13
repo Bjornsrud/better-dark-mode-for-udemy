@@ -29,6 +29,23 @@
     color: var(--applied-text-default) !important;
 }
 
+:root.udemy-dark-mode .js-drawer:has([class*="mobile-nav_"]),
+:root.udemy-dark-mode .js-drawer[class*="mobile-nav_"] {
+    background-color: var(--applied-background-default);
+    color: var(--applied-text-default);
+    --applied-icon-neutral: var(--applied-text-subdued);
+}
+
+:root.udemy-dark-mode .js-drawer:has([class*="mobile-nav_"]) button[class*="side-drawer_close-btn"] {
+    background-color: var(--applied-background-pale);
+    color: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode .ud-btn[class*="full-page-overlay"]:has(~ .js-drawer [class*="mobile-nav_"]) {
+    background-color: rgb(0 0 0 / 60%);
+}
+
+:root.udemy-dark-mode .ud-header .ud-mobile-header-btn > svg.ud-icon-color-neutral,
 :root.udemy-dark-mode header.ud-header .js-header-button > svg.ud-icon-color-neutral {
     --applied-icon-neutral: var(--applied-text-default);
 }
@@ -37,6 +54,7 @@
     --applied-icon-neutral: var(--applied-text-subdued);
 }
 
+:root.udemy-dark-mode .ud-component--subscription-checkout-v2--header img[src$="/logo-udemy.svg"],
 :root.udemy-dark-mode header a[href="/"] img[alt="Udemy"][src$="/logo-udemy.svg"] {
     content: url("https://www.udemy.com/staticx/udemy/images/v7/logo-udemy-inverted.svg");
 }
@@ -200,6 +218,8 @@ svg.ud-icon-color-neutral {
 :root.udemy-dark-mode main [data-purpose="add-to-cart"] button.ud-btn-secondary.add-to-cart,
 :root.udemy-dark-mode button.ud-btn-secondary[data-purpose="add-to-cart-button"],
 :root.udemy-dark-mode button.ud-btn-secondary[data-purpose="show-reviews-modal-trigger-button"],
+:root.udemy-dark-mode [class*="mobile-nav_"] button.ud-btn-secondary,
+:root.udemy-dark-mode .ud-component--subscription-checkout-v2--personal-plan-subscription-checkout button.ud-btn-secondary,
 :root.udemy-dark-mode button.ud-btn-secondary[data-purpose="show-more-review-button"],
 :root.udemy-dark-mode [class*="students-also-bought-module-scss-module__"] button.ud-btn-secondary[class*="_focusable-label_"],
 :root.udemy-dark-mode [data-purpose="course-curriculum"] button.ud-btn-secondary[data-purpose="show-more"],
@@ -215,6 +235,8 @@ svg.ud-icon-color-neutral {
 }
 
 :root.udemy-dark-mode button.ud-btn-secondary[data-purpose="show-reviews-modal-trigger-button"]:hover,
+:root.udemy-dark-mode [class*="mobile-nav_"] button.ud-btn-secondary:hover,
+:root.udemy-dark-mode .ud-component--subscription-checkout-v2--personal-plan-subscription-checkout button.ud-btn-secondary:hover,
 :root.udemy-dark-mode button.ud-btn-secondary[data-purpose="show-more-review-button"]:hover,
 :root.udemy-dark-mode [class*="students-also-bought-module-scss-module__"] button.ud-btn-secondary[class*="_focusable-label_"]:hover,
 :root.udemy-dark-mode [data-purpose="course-curriculum"] button.ud-btn-secondary[data-purpose="show-more"]:hover,
@@ -683,20 +705,71 @@ button.ud-btn-ghost.ud-btn-icon {
     color: var(--applied-icon-star);
 }
 
+:root.udemy-dark-mode section[class*="banner_banner__"][class*="banner_light__"] {
+    background-color: var(--applied-background-pale) !important;
+    background-blend-mode: multiply;
+    color: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode .ud-component--passwordless-auth--app .ud-compact-form-control-container {
+    background-color: var(--applied-background-pale) !important;
+}
+
+:root.udemy-dark-mode .ud-component--passwordless-auth--app input.ud-text-input {
+    background-color: var(--applied-background-pale);
+    color: var(--applied-text-default);
+    caret-color: currentColor;
+}
+
+:root.udemy-dark-mode .ud-component--passwordless-auth--app input.ud-text-input:focus {
+    border-color: var(--applied-text-link);
+}
+
+:root.udemy-dark-mode .ud-component--passwordless-auth--app .ud-compact-form-control-container .ud-form-label {
+    color: var(--applied-text-default);
+}
+
+:root.udemy-dark-mode .ud-component--passwordless-auth--app [class*="auth-layout--footer-container"] {
+    background-color: var(--applied-background-pale);
+    color: var(--applied-text-default);
+}
+
 :root.udemy-dark-mode label[class*="--payment-setting--checkbox--"] {
     background-color: var(--applied-background-pale);
     color: var(--applied-text-default);
 }
 
+:root.udemy-dark-mode .ud-component--subscription-checkout-v2--header button.ud-btn-ghost {
+    --ud-btn-color: var(--applied-text-link);
+    --ud-btn-focus-color: var(--applied-text-link);
+}
+
+:root.udemy-dark-mode .ud-component--subscription-checkout-v2--personal-plan-subscription-checkout [class*="--plan-option--"]:has(input:checked) {
+    background-color: var(--applied-background-pale);
+    border-color: var(--applied-text-link);
+}
+
+:root.udemy-dark-mode .ud-component--subscription-checkout-v2--personal-plan-subscription-checkout [class*="--plan-option--"]:hover:has(input:enabled) {
+    background-color: var(--applied-background-midtone);
+}
+
+:root.udemy-dark-mode .ud-component--subscription-checkout-v2--personal-plan-subscription-checkout svg.ud-icon-color-neutral {
+    --applied-icon-neutral: var(--applied-text-subdued);
+}
+
+:root.udemy-dark-mode .ud-component--subscription-checkout-v2--header [class*="minimal-header-module--header--"],
+:root.udemy-dark-mode .ud-component--subscription-checkout-v2--personal-plan-subscription-checkout [class*="checkout-overview-wrapper--"],
 :root.udemy-dark-mode:has(.ud-component--marketplace-checkout--app) [class*="minimal-header-module--header--"],
 :root.udemy-dark-mode .ud-component--marketplace-checkout--app main[class*="marketplace-checkout--checkout-overview--"] {
     background-color: var(--applied-background-default);
 }
 
+:root.udemy-dark-mode .ud-component--subscription-checkout-v2--personal-plan-subscription-checkout :is([class*="checkout-summary--checkout-summary--"], [class*="sticky-summary-section--"]),
 :root.udemy-dark-mode .ud-component--marketplace-checkout--app aside[class*="marketplace-checkout--checkout-summary--"] {
     background-color: var(--applied-background-pale);
 }
 
+:root.udemy-dark-mode .ud-component--subscription-checkout-v2--personal-plan-subscription-checkout :is(select.ud-select, input.ud-text-input),
 :root.udemy-dark-mode .ud-component--marketplace-checkout--app :is(select.ud-select, input.ud-text-input) {
     background-color: var(--applied-background-pale);
     color: var(--applied-text-default);
@@ -704,10 +777,14 @@ button.ud-btn-ghost.ud-btn-icon {
     --applied-border-input-focus: var(--applied-text-link);
 }
 
+:root.udemy-dark-mode .ud-component--subscription-checkout-v2--personal-plan-subscription-checkout :is(select.ud-select, input.ud-text-input):focus,
 :root.udemy-dark-mode .ud-component--marketplace-checkout--app :is(select.ud-select, input.ud-text-input):focus {
     border-color: var(--applied-text-link);
 }
 
+:root.udemy-dark-mode .ud-component--subscription-checkout-v2--personal-plan-subscription-checkout
+:is([class*="payment-method--secure-connection--"], [class*="--billed-text--"], [class*="--small-muted-text--"],
+    [class*="--gray-text--"], [class*="--line-throughed-price--"]),
 :root.udemy-dark-mode .ud-component--marketplace-checkout--app [class*="payment-method--secure-connection--"] {
     color: var(--applied-text-subdued);
 }
@@ -716,6 +793,7 @@ button.ud-btn-ghost.ud-btn-icon {
     background-image: linear-gradient(90deg, var(--applied-background-default) 60%, var(--applied-background-pale) 60%);
 }
 
+:root.udemy-dark-mode .ud-component--subscription-checkout-v2--personal-plan-subscription-checkout [class*="personal-plan-payment-method--panel--"] .ud-accordion-panel-toggler,
 :root.udemy-dark-mode .ud-component--marketplace-checkout--app [class*="payment-method--payment-method-panel--"] > .ud-accordion-panel-toggler {
     background-color: var(--applied-background-pale);
 }
@@ -730,6 +808,7 @@ button.ud-btn-ghost.ud-btn-icon {
     color: var(--applied-text-subdued);
 }
 
+:root.udemy-dark-mode .ud-component--subscription-checkout-v2--personal-plan-subscription-checkout :is(a[class*="--terms-link-underline--"], [class*="--summary-promo-row--"]),
 :root.udemy-dark-mode .ud-component--marketplace-checkout--app [class*="checkout-terms--checkout-term--"] a {
     color: var(--applied-text-link);
 }
@@ -744,6 +823,7 @@ button.ud-btn-ghost.ud-btn-icon {
     color: var(--applied-text-link);
 }
 
+:root.udemy-dark-mode .ud-component--subscription-checkout-v2--personal-plan-subscription-checkout a[class*="--terms-link-underline--"]:is(:hover, :focus-visible),
 :root.udemy-dark-mode .ud-component--marketplace-checkout--app [class*="checkout-terms--checkout-purchase-term--"] a[href$="/terms/terms-of-use/"]:is(:hover, :focus-visible),
 :root.udemy-dark-mode [data-purpose="safely-set-inner-html:terms-page"] a.link:is(:hover, :focus-visible) {
     color: color-mix(in oklch, var(--applied-text-link) 75%, var(--applied-text-default));
